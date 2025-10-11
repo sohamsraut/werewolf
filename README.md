@@ -34,3 +34,5 @@ One Night Ultimate Werewolf implementation as a web app
     - show log data (data collected during start, night, day, voting)
     - restart game: preserve room id on server, goto role selector
     - exit game: delete room id on server
+ 
+edge case: lone minion -> reassign to lone ww since lose-lose for village otherwise
